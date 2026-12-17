@@ -67,6 +67,7 @@ if (isset($_POST['submit'])) {
         </div>
 
     </div>
+    <BR></BR>
 
     <div class="container" style="background-color: rgba(0, 0, 0, 0.4);
     width: 80rem; margin-top: 10px; padding: 10px; border-radius: 10px;">
